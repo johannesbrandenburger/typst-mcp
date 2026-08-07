@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "mcp[cli]==1.8.0",
+    "mcp[cli]>=1.8.0, <2.0.0",
     "numpy>=2.2.4",
     "pillow>=11.2.1",
 ]
